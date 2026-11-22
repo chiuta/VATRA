@@ -3,7 +3,7 @@
   "slug": "vatra",
   "name": "VATRA — Enciclopedia supraviețuirii",
   "version": "2.3.4",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Ghid complet, off-line, despre supraviețuire: apă, foc, adăpost, hrană, prim ajutor, navigație fără GPS, semnalizare, dezastre naturale și multe altele.",
   "egress": [],
   "permissions": [
@@ -20,8 +20,8 @@
     "vatra:lang",
     "vatra:v1"
   ],
-  "sizeBytes": 2051957,
-  "sha256": "6036d3275b6c58120338ebbaf4c792e49a3cc56f9eeb17ce925884d0c7ce18cd",
+  "sizeBytes": 2052017,
+  "sha256": "4359e32ee5adc5ad05b9c439e310d09a6173f7191d4a0267326e5a07d9ce98ef",
   "csp": {
     "present": true,
     "directives": {
@@ -35,7 +35,8 @@
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
