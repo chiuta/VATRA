@@ -39,7 +39,7 @@ Auditálással ellenőrizve: az oldal nem küld hálózati kéréseket (betölt�
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba esetlegesen beépített külső könyvtárak megtartják saját licencüket.
+Apache-2.0 — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba esetlegesen beépített külső könyvtárak megtartják saját licencüket.
 
 A „Hiba jelentése” hivatkozás (GitHub) mostantól a `chiuta/vatra` tárolóra mutat. Az orvosi/túlélési útmutatások (beleértve az egyetemes ehetőségi tesztet, amely „csak növények, végső megoldás” jelöléssel szerepel) a szerző tartalmai maradnak, az oldalon és fent szereplő figyelmeztetéssel.
 

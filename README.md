@@ -45,7 +45,7 @@ Verified by audit: the page makes no network requests (0 requests on load, no `f
 
 ## License
 
-MIT — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Any third-party libraries included in the file keep their own licenses.
+Apache-2.0 — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Any third-party libraries included in the file keep their own licenses.
 
 The "Report an error" link (GitHub) now points to `chiuta/vatra`. The medical/survival guidance (including the universal edibility test, marked "plants only, last resort") remains the author's content, with the disclaimer on the page and above.
 

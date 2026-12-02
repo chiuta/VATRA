@@ -39,7 +39,7 @@ Verificado mediante auditoría: la página no realiza solicitudes de red (0 soli
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Apache-2.0 — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
 El enlace «Informar de un error» (GitHub) apunta ahora a `chiuta/vatra`. Las indicaciones médicas y de supervivencia (incluido el test universal de comestibilidad, marcado «solo plantas, último recurso») siguen siendo contenido del autor, con el aviso que figura en la página y más arriba.
 

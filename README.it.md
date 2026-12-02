@@ -39,7 +39,7 @@ Verificato tramite audit: la pagina non effettua richieste di rete (0 richieste 
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
+Apache-2.0 — vedi il file `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
 
 Il link «Segnala un errore» (GitHub) ora rimanda a `chiuta/vatra`. Le indicazioni mediche/di sopravvivenza (compreso il test universale di commestibilità, contrassegnato «solo piante, ultima risorsa») restano contenuto dell'autore, con l'avvertenza presente nella pagina e qui sopra.
 
