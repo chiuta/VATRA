@@ -2,6 +2,11 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: în modul cu culori forțate (Windows High Contrast) navigarea activă, chip-urile, butoanele de temă și lampa «aprinsă» folosesc `Highlight`/`HighlightText`; înainte starea selectată dispărea. Inel de focalizare vizibil.
+- Teste: `tests/forced-colors.test.mjs`.
+
 ## 2.3.5 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

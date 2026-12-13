@@ -20,8 +20,8 @@
     "vatra:lang",
     "vatra:v1"
   ],
-  "sizeBytes": 2075531,
-  "sha256": "9172d44f1c1dd346efd2bd33ada507094da70a2325e9fac8127eb9a4820ee668",
+  "sizeBytes": 2076071,
+  "sha256": "e7d43e191f5f9b716204c5edecc2d701bba81fd1da1d626315bddf11ec2dd8b3",
   "csp": {
     "present": true,
     "directives": {
