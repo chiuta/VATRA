@@ -20,8 +20,8 @@
     "vatra:lang",
     "vatra:v1"
   ],
-  "sizeBytes": 2075531,
-  "sha256": "9172d44f1c1dd346efd2bd33ada507094da70a2325e9fac8127eb9a4820ee668",
+  "sizeBytes": 2104935,
+  "sha256": "be10df08f360a5e974ba6005dc0f936b3bc64f9ff062892621ed059944f7bc35",
   "csp": {
     "present": true,
     "directives": {
@@ -68,6 +68,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -87,6 +88,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
