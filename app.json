@@ -20,13 +20,13 @@
     "vatra:lang",
     "vatra:v1"
   ],
-  "sizeBytes": 2106737,
-  "sha256": "07d1ef648c565ab33ba2d5e9ca5bce55d6d95ff0f2804f7fe495bf9ab11f5a62",
+  "sizeBytes": 2109175,
+  "sha256": "b5e2459d49cf2f7409bd48a2e269364f332b7178baec502181f586e3f897db0d",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×10",
+      "script-src": "sha256×11",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "font-src": "data:",
