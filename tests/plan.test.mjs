@@ -3,7 +3,7 @@
 import {launch, check, summary, axeRun, hOverflow} from "./_lib.mjs";
 import fs from "node:fs";
 
-const {browser, page, st} = await launch({w: 1280, h: 900});
+const {browser, page, st} = await launch({w: 1280, h: 900, served: true}); // https: reîncărcarea trebuie să păstreze localStorage
 await page.waitForTimeout(600);
 const go = async () => { await page.click('.navlink[data-sec="plan"]'); await page.waitForTimeout(150); };
 const sel = (id, v) => page.selectOption("#" + id, v);

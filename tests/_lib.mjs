@@ -15,19 +15,27 @@ export const AXE = (AXE_PATH && fs.existsSync(AXE_PATH)) ? fs.readFileSync(AXE_P
 let fails = 0, passes = 0;
 export function check(name, cond, extra) { if (cond) { passes++; console.log("  ok  " + name); } else { fails++; console.log("FAIL  " + name + (extra !== undefined ? "  -> " + JSON.stringify(extra) : "")); } }
 export function summary() { console.log(`\n${passes} reușite, ${fails} eșuate`); process.exit(fails ? 1 : 0); }
-export async function launch({w = 1280, h = 800, args = [], perm = [], bypassCSP = false, colorScheme, reducedMotion, init, file} = {}) {
+// served: pagina e servită din depozit pe o origine https fictivă (rute Playwright, fără rețea). Pe file:// Chromium headless
+// pierde uneori localStorage la reîncărcare, deci testele de persistență trebuie să ruleze pe o origine reală.
+const ORIGIN = "https://vatra.test/";
+const MIME = {".html": "text/html; charset=utf-8", ".js": "text/javascript", ".json": "application/json", ".webmanifest": "application/manifest+json", ".png": "image/png", ".svg": "image/svg+xml", ".css": "text/css"};
+export async function launch({w = 1280, h = 800, args = [], perm = [], bypassCSP = false, colorScheme, reducedMotion, init, file, served = false} = {}) {
   const browser = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args});
-  const ctx = await browser.newContext({viewport: {width: w, height: h}, bypassCSP, permissions: perm, colorScheme, reducedMotion, acceptDownloads: true});
+  const ctx = await browser.newContext({viewport: {width: w, height: h}, bypassCSP, permissions: perm, colorScheme, reducedMotion, acceptDownloads: true, ...(served ? {serviceWorkers: "block"} : {})});
   await ctx.route(/^https?:/, r => r.abort());
+  if (served) await ctx.route(ORIGIN + "**", r => {
+    const f = path.join(HERE, "..", decodeURIComponent(new URL(r.request().url()).pathname));
+    return fs.existsSync(f) && fs.statSync(f).isFile() ? r.fulfill({body: fs.readFileSync(f), contentType: MIME[path.extname(f)] || "application/octet-stream"}) : r.fulfill({status: 404, body: ""});
+  });
   const page = await ctx.newPage();
   const st = {errs: [], net: [], csp: []};
   page.on("pageerror", e => st.errs.push(String(e)));
   page.on("console", m => { if (m.type() === "error") st.errs.push("console:" + m.text()); });
-  page.on("request", r => { if (/^https?:/.test(r.url())) st.net.push(r.url()); });
+  page.on("request", r => { if (/^https?:/.test(r.url()) && !(served && r.url().startsWith(ORIGIN))) st.net.push(r.url()); });
   await page.addInitScript(() => { window.__csp = []; document.addEventListener("securitypolicyviolation", e => window.__csp.push(e.violatedDirective + " " + e.blockedURI)); });
   await page.addInitScript(() => { try { localStorage.setItem("vatra:lang", "ro"); } catch (e) {} });
   if (init) await page.addInitScript(init);
-  await page.goto("file://" + (file || INDEX));
+  await page.goto(served ? ORIGIN + "index.html" : "file://" + (file || INDEX));
   return {browser, ctx, page, st};
 }
 export async function axeRun(page) {
